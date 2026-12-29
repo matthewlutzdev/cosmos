@@ -46,6 +46,6 @@ Pictures come from the [NASA Image and Video Library](https://images.nasa.gov), 
 
 <div align="center"><br>
 
-Made by [Matthew Lutz](https://matthewlutzdev.github.io/matthewlutzdev/)
+Made by [Matthew Lutz](https://matt-lutz.com/)
 
 </div>
